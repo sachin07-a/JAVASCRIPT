@@ -1,0 +1,29 @@
+#PHASE--1
+git init(initialization)---U
+git status(report)
+git add file_name(to add file to stage from cd)--A
+git add file_name1 file_name2--A
+git add . (to add all files to stage from a folder)
+git commit -m "message" ()--DONE NO LETTER
+#then check status using : git status
+
+rm -rf * (to remove every file and initialized repository)
+clear (to clear chat)
+
+git log (we can see whats there in the repository)
+
+U-- untracked 
+A--tracked and pushed towards stage
+M--modified
+ --commited
+
+git log (to see complete report with date)
+ --- use q to exit log page
+git log --oneline (for report in a structured way)
+git diff (we can see whats the exact change)
+
+#PHASE--2
+
+
+
+
