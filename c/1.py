@@ -12,3 +12,4 @@ with open("records.csv") as f:
     for row in csv.DictReader(f):
         loaded[int(row["roll"])]=(row["name"],float(row["cgpa"]))
 print(loaded)
+print("hello ,ji")
