@@ -24,8 +24,12 @@ git diff (we can see whats the exact change)
 
 #PHASE--2   
 
+<<<<<<< HEAD
 github and github
 git hub
+=======
+github and github nyc
+>>>>>>> ce0c8928d53627b41c03b6b1c9dd7218711e5dae
 
 
 
