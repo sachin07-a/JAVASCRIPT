@@ -22,7 +22,9 @@ git log (to see complete report with date)
 git log --oneline (for report in a structured way)
 git diff (we can see whats the exact change)
 
-#PHASE--2
+#PHASE--2   
+
+git
 
 
 
