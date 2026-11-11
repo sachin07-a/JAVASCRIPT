@@ -13,4 +13,6 @@ let number1 = Number(prompt("Enter first number"));
 let number2 = Number(prompt("Enter second number"));
 
 
-let answer
+let answer= number1 + number2;
+console.log(answer);
+console.log("The sum of " + number1 + " and " + number2 + " is: " + answer);
