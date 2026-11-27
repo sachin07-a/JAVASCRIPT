@@ -54,7 +54,8 @@ let arr= [];
    console.log(or);
 
 // 2.New array return krte hain(Non-Mutating methods)
- // A.slice();-->traversing from start-index to end index and returns that elements in array
+ // A.slice();-->traversing from start-index to end index and returns 
+ // that elements in array
 
   let qr=[2,9,3,1,4,6,0,7,8];
   let result = qr.slice(3,5);
