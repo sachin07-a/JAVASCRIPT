@@ -77,7 +77,7 @@ let arr= [];
 
  // C.map();-->ye kabhi bhi array ki length short(reduce) nhi kar skta
 
-  let yr=[1,3,22,33,43,7,32,23];
+  let pr=[1,3,22,33,43,7,32,23];
    //     let res= yr.map(()=>{
    //      return "HEY"; 
    //   })
