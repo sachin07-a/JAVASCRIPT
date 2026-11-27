@@ -25,8 +25,8 @@ let arr= [];
   arrr.reverse();
   console.log(arrr);
 
-// sort();-->sort krna asscending aur descending mein;
-  //-->does on the basis of ASCII-value;
+ // sort();-->sort krna asscending aur descending mein;
+  //-->sorts on the basis of ASCII-value;
 
   let prr = [1,7,3,2,2,3,4,1];
   prr.sort();
