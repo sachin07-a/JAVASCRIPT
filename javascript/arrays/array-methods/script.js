@@ -183,14 +183,26 @@ let arr= [];
 
  // F.reduce();-->ek bhi hoga to return true/false
 
+ let prrr=[1,2,3,4,5,6,7,8,9,10];
+ let rest= prrr.reduce((accumulator,value)=>{
+   return (accumulator += value); 
+ },0);
+ 
+ console.log(rest)
+
+ let prs=[1,2,3,4,5,6,7,8,9,10];
+ let resu= prs.reduce((accumulator,value)=>{
+   return (accumulator *= value); 
+ },1);
+ console.log(resu)
+
  
  // G.some();
- let abcd=["priya","rakshita","chandu"]
+ let abcd= ["priya","rakshita","chandu"];
  let abcd1= abcd.some((val)=>{
    return val==="priya";
- })
- console.log(abcd1)
-
+ });
+ console.log(abcd1);
  
  // H.every();
  let findName="priya";
