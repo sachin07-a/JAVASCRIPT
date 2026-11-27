@@ -22,7 +22,68 @@ git log (to see complete report with date)
 git log --oneline (for report in a structured way)
 git diff (we can see whats the exact change)
 
-#PHASE--2   
+#NOTE--- U--STAGING AREA--A--git commit -m "_"--REPOSITORY
+
+#PHASE--2(undoing changes)
+
+bringing untracked file from staging directory to working directory-- git 
+bringing file from repository to staging directory-- git reset
+ --there are 3 types a.soft reset(repo to staging area) or (repo--stage--unstage--remove)
+                     b.mix reset(direct repo to working directory) or (repo--unstage--remove)
+                     c.hard reset(directly removing from repository) or ()
+
+A. SOFT
+echo "hello1" >> file_name.txt (to add "hello" in file_name.txt)
+ls (to  check where we have added)
+cat file_name.txt (to check what we have added in file_name.txt)
+git add .
+git commit -m "first commit"
+git status file_name.txt
+git log --one line  (to see the commit info)
+
+echo "hello1" > file_name.txt (to append "hello1" in file_name.txt)
+cat file_name.txt (to get to see hello and hello1 above and below)
+git status
+git add .
+git commit -m "second commit"
+git reset --soft HEAD~1 (as we use this command, 2nd commit will be removed from repository and comes to staging area and it is modified)
+
+NOTE-- unstaging untracked file we use -- rm cash
+
+git restore --staged file_name.txt (now it is unstaged and modified)
+git restore file_name.txt (to remove "hello1")
+git status (to get working tree clean)
+
+B. MIX
+echo "hello1" >> file_name.txt
+git add .
+git commit -m "second commit"
+git log --oneline
+cat file_name.txt (to get "hello" & "hello1")
+git reset HEAD~1 (To unstage,modifyand untrack file )
+cat file_name.txt (to get "hello" and "hello1")
+git restore file_name.txt (to remove "hello1")
+cat file_name.txt (to get "hello")
+git status (working tree clean)
+
+C. HARD
+echo "hello1" >> file_name.txt
+git add .
+git commit -m "second commit"
+git log --oneline (to see second commit , first commit)
+git reset --hard HARD~1 ( "hello1" is removed directly fromm repository)
+git status (working tree clean)
+
+#REVERTING A COMMIT (sepcific removal FROM repo to bring it in wd)
+
+
+
+
+
+
+
+ 
+
 
 
 
