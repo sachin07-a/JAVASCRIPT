@@ -31,6 +31,7 @@ console.log(student2["name"])
  // if we are updating a existing key it will replace your value 
   student1.sports= "Cricket"
   console.log(student1)
+  
   student1.age= 19
   console.log(student1)
     
