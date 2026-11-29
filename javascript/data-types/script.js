@@ -29,3 +29,21 @@
  
  console.log("obj1",obj1);
  console.log("obj2",obj2);
+
+ // DEEP-COPY vs SHALLOW-COPY
+
+ // shallow-copy--> level-1 copy
+ let ptr= {
+    name: "sachin",
+    age: 19,
+    adress: {
+        street: "gumpa",
+        city: "bidar"
+    },
+ };
+ let ptr1 = {...ptr};
+ ptr1.name= "rakshita"
+ ptr1.adress.city= "bhalki"
+
+ console.log(ptr)
+ console.log(ptr1)
