@@ -47,3 +47,4 @@
 
  console.log(ptr)
  console.log(ptr1)
+ console.log(hi)
